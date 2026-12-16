@@ -37,7 +37,7 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-copy">
             <p className="eyebrow"><span className="status-dot"></span> TECHNOLOGY THAT MOVES YOU FORWARD</p>
-            <h1>Build what’s next.<br /><span>Make it matter.</span></h1>
+            <h1>Build what’s next.<br /><span>Make it best.</span></h1>
             <p className="hero-description">
               We turn ambitious ideas into thoughtful digital experiences,
               combining technology, design and strategy to help businesses grow.
